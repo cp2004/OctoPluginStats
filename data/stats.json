@@ -2,72 +2,6 @@
   "eeprom_marlin": {
     "history": [
       {
-        "date": "2026-11-20",
-        "total": 1689,
-        "versions": [
-          {
-            "version": "3.3.0",
-            "instances": 1604
-          },
-          {
-            "version": "1.2.1",
-            "instances": 30
-          },
-          {
-            "version": "3.2.0",
-            "instances": 26
-          },
-          {
-            "version": "3.1.0",
-            "instances": 17
-          },
-          {
-            "version": "0+unknown",
-            "instances": 3
-          },
-          {
-            "version": "2.0.0",
-            "instances": 3
-          },
-          {
-            "version": "0.post276+g4b643d4",
-            "instances": 2
-          },
-          {
-            "version": "1.4",
-            "instances": 2
-          },
-          {
-            "version": "3.0.1",
-            "instances": 2
-          },
-          {
-            "version": "4.0.0.8",
-            "instances": 2
-          },
-          {
-            "version": "0+unknown.gdaab538e",
-            "instances": 1
-          },
-          {
-            "version": "1.0.4",
-            "instances": 1
-          },
-          {
-            "version": "3.0.0",
-            "instances": 1
-          },
-          {
-            "version": "3.0.2",
-            "instances": 1
-          },
-          {
-            "version": "3.3.1",
-            "instances": 1
-          }
-        ]
-      },
-      {
         "date": "2026-11-21",
         "total": 1695,
         "versions": [
@@ -2424,21 +2358,123 @@
             "instances": 1
           }
         ]
+      },
+      {
+        "date": "2026-12-21",
+        "total": 1643,
+        "versions": [
+          {
+            "version": "3.3.0",
+            "instances": 1552
+          },
+          {
+            "version": "1.2.1",
+            "instances": 35
+          },
+          {
+            "version": "3.2.0",
+            "instances": 26
+          },
+          {
+            "version": "3.1.0",
+            "instances": 17
+          },
+          {
+            "version": "2.0.0",
+            "instances": 4
+          },
+          {
+            "version": "0+unknown",
+            "instances": 3
+          },
+          {
+            "version": "0.post276+g4b643d4",
+            "instances": 2
+          },
+          {
+            "version": "1.4",
+            "instances": 2
+          },
+          {
+            "version": "3.0.1",
+            "instances": 2
+          },
+          {
+            "version": "4.0.0.8",
+            "instances": 2
+          },
+          {
+            "version": "4.0.0.9.dev2",
+            "instances": 2
+          },
+          {
+            "version": "0+unknown.gdaab538e",
+            "instances": 1
+          },
+          {
+            "version": "3.0.0",
+            "instances": 1
+          },
+          {
+            "version": "3.0.2",
+            "instances": 1
+          },
+          {
+            "version": "3.3.1",
+            "instances": 1
+          },
+          {
+            "version": "4.0.0.8.post2.dev0+gbdfd30d",
+            "instances": 1
+          },
+          {
+            "version": "4.0.0.9.dev1",
+            "instances": 1
+          },
+          {
+            "version": "4.0.0.9.dev3",
+            "instances": 1
+          },
+          {
+            "version": "4.0.0.9.dev4",
+            "instances": 1
+          },
+          {
+            "version": "4.0.0.9.dev5",
+            "instances": 1
+          },
+          {
+            "version": "4.1.0",
+            "instances": 1
+          },
+          {
+            "version": "4.1.0rc1",
+            "instances": 1
+          },
+          {
+            "version": "4.1.1.dev6",
+            "instances": 1
+          },
+          {
+            "version": "4.1.1.dev7",
+            "instances": 1
+          }
+        ]
       }
     ],
-    "total": 1649,
+    "total": 1643,
     "versions": [
       {
         "version": "3.3.0",
-        "instances": 1558
+        "instances": 1552
       },
       {
         "version": "1.2.1",
-        "instances": 36
+        "instances": 35
       },
       {
         "version": "3.2.0",
-        "instances": 25
+        "instances": 26
       },
       {
         "version": "3.1.0",
@@ -2450,10 +2486,6 @@
       },
       {
         "version": "0+unknown",
-        "instances": 3
-      },
-      {
-        "version": "4.0.0.8",
         "instances": 3
       },
       {
@@ -2469,7 +2501,7 @@
         "instances": 2
       },
       {
-        "version": "3.3.1",
+        "version": "4.0.0.8",
         "instances": 2
       },
       {
@@ -2486,6 +2518,10 @@
       },
       {
         "version": "3.0.2",
+        "instances": 1
+      },
+      {
+        "version": "3.3.1",
         "instances": 1
       },
       {
@@ -2528,24 +2564,6 @@
   },
   "ws281x_led_status": {
     "history": [
-      {
-        "date": "2026-11-20",
-        "total": 265,
-        "versions": [
-          {
-            "version": "0.8.1",
-            "instances": 261
-          },
-          {
-            "version": "0+unknown",
-            "instances": 3
-          },
-          {
-            "version": "0.8.1+80.g089c58c",
-            "instances": 1
-          }
-        ]
-      },
       {
         "date": "2026-11-21",
         "total": 264,
@@ -3067,13 +3085,31 @@
             "instances": 1
           }
         ]
+      },
+      {
+        "date": "2026-12-21",
+        "total": 273,
+        "versions": [
+          {
+            "version": "0.8.1",
+            "instances": 270
+          },
+          {
+            "version": "0+unknown",
+            "instances": 3
+          },
+          {
+            "version": "0.8.1+80.g089c58c",
+            "instances": 1
+          }
+        ]
       }
     ],
-    "total": 274,
+    "total": 273,
     "versions": [
       {
         "version": "0.8.1",
-        "instances": 271
+        "instances": 270
       },
       {
         "version": "0+unknown",
@@ -3087,20 +3123,6 @@
   },
   "autologin_config": {
     "history": [
-      {
-        "date": "2026-11-20",
-        "total": 249,
-        "versions": [
-          {
-            "version": "0.2.1",
-            "instances": 243
-          },
-          {
-            "version": "0.2.0",
-            "instances": 7
-          }
-        ]
-      },
       {
         "date": "2026-11-21",
         "total": 248,
@@ -3506,6 +3528,20 @@
             "instances": 8
           }
         ]
+      },
+      {
+        "date": "2026-12-21",
+        "total": 262,
+        "versions": [
+          {
+            "version": "0.2.1",
+            "instances": 255
+          },
+          {
+            "version": "0.2.0",
+            "instances": 8
+          }
+        ]
       }
     ],
     "total": 262,
@@ -3522,16 +3558,6 @@
   },
   "virtual_printerconfig": {
     "history": [
-      {
-        "date": "2026-11-20",
-        "total": 93,
-        "versions": [
-          {
-            "version": "2022.7.4",
-            "instances": 93
-          }
-        ]
-      },
       {
         "date": "2026-11-21",
         "total": 93,
@@ -3821,6 +3847,16 @@
             "instances": 86
           }
         ]
+      },
+      {
+        "date": "2026-12-21",
+        "total": 86,
+        "versions": [
+          {
+            "version": "2022.7.4",
+            "instances": 86
+          }
+        ]
       }
     ],
     "total": 86,
@@ -3833,16 +3869,6 @@
   },
   "wled": {
     "history": [
-      {
-        "date": "2026-11-20",
-        "total": 176,
-        "versions": [
-          {
-            "version": "0.2.1",
-            "instances": 176
-          }
-        ]
-      },
       {
         "date": "2026-11-21",
         "total": 177,
@@ -4132,40 +4158,28 @@
             "instances": 184
           }
         ]
+      },
+      {
+        "date": "2026-12-21",
+        "total": 183,
+        "versions": [
+          {
+            "version": "0.2.1",
+            "instances": 183
+          }
+        ]
       }
     ],
-    "total": 184,
+    "total": 183,
     "versions": [
       {
         "version": "0.2.1",
-        "instances": 184
+        "instances": 183
       }
     ]
   },
   "gcode_macro": {
     "history": [
-      {
-        "date": "2026-11-20",
-        "total": 159,
-        "versions": [
-          {
-            "version": "1.3.0",
-            "instances": 157
-          },
-          {
-            "version": "1.1.1",
-            "instances": 1
-          },
-          {
-            "version": "1.2.0",
-            "instances": 1
-          },
-          {
-            "version": "1.2.1",
-            "instances": 1
-          }
-        ]
-      },
       {
         "date": "2026-11-21",
         "total": 159,
@@ -4783,6 +4797,24 @@
             "instances": 1
           }
         ]
+      },
+      {
+        "date": "2026-12-21",
+        "total": 150,
+        "versions": [
+          {
+            "version": "1.3.0",
+            "instances": 147
+          },
+          {
+            "version": "1.1.1",
+            "instances": 2
+          },
+          {
+            "version": "1.2.0",
+            "instances": 1
+          }
+        ]
       }
     ],
     "total": 150,
@@ -4803,20 +4835,6 @@
   },
   "onedrive_backup": {
     "history": [
-      {
-        "date": "2026-11-20",
-        "total": 197,
-        "versions": [
-          {
-            "version": "1.0.1",
-            "instances": 196
-          },
-          {
-            "version": "1.2.4",
-            "instances": 1
-          }
-        ]
-      },
       {
         "date": "2026-11-21",
         "total": 200,
@@ -5222,13 +5240,27 @@
             "instances": 1
           }
         ]
+      },
+      {
+        "date": "2026-12-21",
+        "total": 195,
+        "versions": [
+          {
+            "version": "1.0.1",
+            "instances": 194
+          },
+          {
+            "version": "1.2.4",
+            "instances": 1
+          }
+        ]
       }
     ],
-    "total": 197,
+    "total": 195,
     "versions": [
       {
         "version": "1.0.1",
-        "instances": 196
+        "instances": 194
       },
       {
         "version": "1.2.4",
@@ -5238,20 +5270,6 @@
   },
   "onedrive_files": {
     "history": [
-      {
-        "date": "2026-11-20",
-        "total": 90,
-        "versions": [
-          {
-            "version": "1.0.6",
-            "instances": 89
-          },
-          {
-            "version": "1.0.5",
-            "instances": 1
-          }
-        ]
-      },
       {
         "date": "2026-11-21",
         "total": 90,
@@ -5581,6 +5599,20 @@
             "instances": 1
           }
         ]
+      },
+      {
+        "date": "2026-12-21",
+        "total": 82,
+        "versions": [
+          {
+            "version": "1.0.6",
+            "instances": 81
+          },
+          {
+            "version": "1.0.5",
+            "instances": 1
+          }
+        ]
       }
     ],
     "total": 82,
@@ -5597,16 +5629,6 @@
   },
   "camerastreamer_control": {
     "history": [
-      {
-        "date": "2026-11-20",
-        "total": 585,
-        "versions": [
-          {
-            "version": "1.0.1",
-            "instances": 585
-          }
-        ]
-      },
       {
         "date": "2026-11-21",
         "total": 581,
@@ -5896,13 +5918,23 @@
             "instances": 561
           }
         ]
+      },
+      {
+        "date": "2026-12-21",
+        "total": 562,
+        "versions": [
+          {
+            "version": "1.0.1",
+            "instances": 562
+          }
+        ]
       }
     ],
-    "total": 561,
+    "total": 562,
     "versions": [
       {
         "version": "1.0.1",
-        "instances": 561
+        "instances": 562
       }
     ]
   }
